@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="32" height="32">
+  <title>Foehn</title>
+  <defs><clipPath id="foehn-c"><circle cx="50" cy="50" r="50"/></clipPath></defs>
+  <!-- small-size variant: wider gap so it stays open at 16px -->
+  <g clip-path="url(#foehn-c)" fill="#F4892B">
+    <path d="M0,0 H100 V62 C72,48 52,32 34,32 C22,32 14,46 0,52 Z"/>
+    <path d="M0,68 C14,62 22,46 34,46 C52,46 72,61 100,73 V100 H0 Z"/>
+  </g>
+</svg>

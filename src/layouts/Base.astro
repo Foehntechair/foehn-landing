@@ -1,0 +1,73 @@
+---
+import "@fontsource/cormorant-garamond/500.css";
+import "@fontsource/cormorant-garamond/600.css";
+import "../styles/global.css";
+import { ui, href, asset, languages, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  /** Path of this page without language prefix, e.g. "/" or "/guides/hiddify/". */
+  path: string;
+}
+
+const { lang, path } = Astro.props;
+const t = ui[lang];
+const title = Astro.props.title ?? t.title;
+const description = Astro.props.description ?? t.description;
+const other: Lang = lang === "ru" ? "en" : "ru";
+const canonical = new URL(href(lang, path), Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {Object.keys(languages).map((l) => (
+      <link rel="alternate" hreflang={l} href={new URL(href(l as Lang, path), Astro.site)} />
+    ))}
+    <meta name="theme-color" content="#fbf7f2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={t.slogan} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <link rel="icon" href={asset("favicon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href={href(lang, "/")} aria-label={t.homeLabel}>
+          <picture>
+            <source srcset={asset("assets/logo-dark.svg")} media="(prefers-color-scheme: dark)" />
+            <img src={asset("assets/logo.svg")} alt="Foehn" width="112" height="33" />
+          </picture>
+        </a>
+        <nav class="nav" aria-label="Menu">
+          <a href={href(lang, "/#how")}>{t.nav.how}</a>
+          <a href={href(lang, "/guides/")}>{t.nav.guides}</a>
+          <a href={href(lang, "/#faq")}>{t.nav.faq}</a>
+          <a class="lang" href={href(other, path)} hreflang={other} lang={other}>{other.toUpperCase()}</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <span class="footer-brand">
+          <img class="seal-mark" src={asset("assets/mark.svg")} alt="" width="28" height="28" />
+          <span>© {new Date().getFullYear()} Foehn</span>
+        </span>
+        <span class="muted">{t.footerNote}</span>
+      </div>
+    </footer>
+  </body>
+</html>

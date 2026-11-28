@@ -1,0 +1,16 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import GuidePage from "../../../components/GuidePage.astro";
+
+export async function getStaticPaths() {
+  const guides = await getCollection("guides", (g) => g.id.startsWith("en/"));
+  return guides.map((entry) => ({ params: { slug: entry.id.split("/")[1] }, props: { entry } }));
+}
+
+const { entry } = Astro.props as { entry: CollectionEntry<"guides"> };
+const slug = entry.id.split("/")[1];
+---
+<Base lang="en" path={`/guides/${slug}/`} title={`${entry.data.title} — Foehn`} description={entry.data.description}>
+  <GuidePage lang="en" entry={entry} />
+</Base>

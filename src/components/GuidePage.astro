@@ -1,0 +1,16 @@
+---
+import { render, type CollectionEntry } from "astro:content";
+import { ui, href, type Lang } from "../i18n";
+
+interface Props { lang: Lang; entry: CollectionEntry<"guides"> }
+const { lang, entry } = Astro.props;
+const t = ui[lang];
+const { Content } = await render(entry);
+---
+<article class="section">
+  <div class="wrap narrow prose">
+    <p><a class="muted-link" href={href(lang, "/guides/")}>← {t.guidesTitle}</a></p>
+    <h1>{entry.data.title}</h1>
+    <Content />
+  </div>
+</article>
