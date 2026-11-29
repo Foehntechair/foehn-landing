@@ -26,6 +26,7 @@ const canonical = new URL(href(lang, path), Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
     <link rel="canonical" href={canonical} />
     {Object.keys(languages).map((l) => (
       <link rel="alternate" hreflang={l} href={new URL(href(l as Lang, path), Astro.site)} />
