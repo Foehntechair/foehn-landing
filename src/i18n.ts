@@ -163,5 +163,7 @@ export const ui = {
 
 export const apps = [
   { name: "Hiddify", url: "https://github.com/hiddify/hiddify-app/releases", guide: "hiddify", platforms: [true, true, true] },
-  { name: "sing-box", url: "https://sing-box.sagernet.org/clients/", guide: null, platforms: [true, true, false] },
+  { name: "sing-box", url: "https://sing-box.sagernet.org/clients/", guide: "singbox", platforms: [true, true, false] },
+  { name: "Happ", url: "https://github.com/Happ-proxy", guide: "happ", platforms: [true, true, true] },
+  { name: "Streisand", url: "https://apps.apple.com/app/streisand/id6450534064", guide: "streisand", platforms: [true, false, false] },
 ] as const;
