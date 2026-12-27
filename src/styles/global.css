@@ -204,6 +204,8 @@ details p { margin: 0 0 22px; color: var(--muted); }
 .site-footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 14px; }
 .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .footer-brand { display: inline-flex; align-items: center; gap: 12px; }
+.footer-contacts { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; font-size: 12px; }
+.footer-contacts a { color: inherit; }
 .seal-mark { display: block; padding: 4px; border: 1.5px solid var(--accent); }
 
 /* Guides */

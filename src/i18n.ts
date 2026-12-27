@@ -2,6 +2,8 @@ export const languages = { ru: "Русский", en: "English" } as const;
 export type Lang = keyof typeof languages;
 export const defaultLang: Lang = "ru";
 
+export const mail = { support: "breeze@getfoehn.com", abuse: "stormwatch@getfoehn.com" } as const;
+
 /** Prefix a site path with the configured base and language. */
 export function href(lang: Lang, path = "/"): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -81,6 +83,7 @@ export const ui = {
       {
         q: "Что делать, если не работает?",
         a: "Обновите подписку в приложении и попробуйте профиль «Авто». Чаще всего этого достаточно: мы сами переводим подписки на рабочие серверы.",
+        contact: "Не помогло — напишите нам:",
       },
       {
         q: "Почему Foehn?",
@@ -89,6 +92,8 @@ export const ui = {
     ],
     guidesTitle: "Инструкции",
     backHome: "← На главную",
+    supportLabel: "Поддержка",
+    abuseLabel: "Жалобы",
     footerNote: "Фён — тёплый ветер с гор",
   },
   en: {
@@ -149,6 +154,7 @@ export const ui = {
       {
         q: "What if it doesn't work?",
         a: "Update the subscription in your app and try the “Auto” profile. That's usually enough: we move subscriptions to working servers ourselves.",
+        contact: "Still stuck? Write to us:",
       },
       {
         q: "Why Foehn?",
@@ -157,6 +163,8 @@ export const ui = {
     ],
     guidesTitle: "Guides",
     backHome: "← Back to home",
+    supportLabel: "Support",
+    abuseLabel: "Abuse",
     footerNote: "Foehn — a warm wind off the mountains",
   },
 } as const;

@@ -2,7 +2,7 @@
 import "@fontsource/cormorant-garamond/500.css";
 import "@fontsource/cormorant-garamond/600.css";
 import "../styles/global.css";
-import { ui, href, asset, languages, type Lang } from "../i18n";
+import { ui, href, asset, mail, languages, type Lang } from "../i18n";
 
 interface Props {
   lang: Lang;
@@ -68,6 +68,10 @@ const canonical = new URL(href(lang, path), Astro.site);
           <span>© {new Date().getFullYear()} Foehn</span>
         </span>
         <span class="muted">{t.footerNote}</span>
+      </div>
+      <div class="wrap footer-contacts muted">
+        <span>{t.supportLabel}: <a href={`mailto:${mail.support}`}>{mail.support}</a></span>
+        <span>{t.abuseLabel}: <a href={`mailto:${mail.abuse}`}>{mail.abuse}</a></span>
       </div>
     </footer>
   </body>

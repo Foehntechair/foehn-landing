@@ -1,5 +1,5 @@
 ---
-import { ui, apps, href, type Lang } from "../i18n";
+import { ui, apps, href, mail, type Lang } from "../i18n";
 
 interface Props {
   lang: Lang;
@@ -114,7 +114,12 @@ const t = ui[lang];
       {t.faq.map((item) => (
         <details>
           <summary>{item.q}</summary>
-          <p>{item.a}</p>
+          <p>
+            {item.a}
+            {"contact" in item && (
+              <> {item.contact} <a href={`mailto:${mail.support}`}>{mail.support}</a></>
+            )}
+          </p>
         </details>
       ))}
     </div>
