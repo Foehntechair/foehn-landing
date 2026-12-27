@@ -1,15 +1,15 @@
 ---
 title: Hiddify
 description: How to connect to Foehn with the Hiddify app on iOS, macOS, Android, Windows and Linux.
-order: 1
+order: 5
 ---
 
-Hiddify is a free, open-source app available on every platform, so we recommend starting with it.
+Hiddify is a free, open-source app available on every platform, though on iOS not in every region.
 
 ## 1. Install the app
 
-- **iOS and macOS** — App Store.
-- **Android** — Google Play or the APK from the [releases page](https://github.com/hiddify/hiddify-app/releases).
+- **iOS and macOS** — App Store (on iOS, not available in every region).
+- **Android** — from the [developer's site](https://hiddify.com/).
 - **Windows and Linux** — the installer from the [releases page](https://github.com/hiddify/hiddify-app/releases).
 
 ## 2. Copy your subscription link

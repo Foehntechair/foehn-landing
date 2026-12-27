@@ -1,15 +1,15 @@
 ---
 title: Happ
 description: How to connect to Foehn with the Happ app on iOS, Android, macOS and Windows.
-order: 3
+order: 6
 ---
 
-Happ is a free client for working with subscriptions. Get it only from official sources: the [App Store](https://apps.apple.com/app/id6504287215), Google Play or the [developer's GitHub page](https://github.com/Happ-proxy). Beware of fake copies with a similar name.
+Happ is a free client for working with subscriptions. Get it only from official sources: the App Store or the [developer's site](https://www.happ.su/). Beware of fake copies with a similar name.
 
 ## 1. Install the app
 
-- **iOS and macOS** — App Store.
-- **Android** — Google Play or the APK from the developer's page.
+- **iOS and macOS** — App Store (on iOS, not available in every region).
+- **Android** — from the [developer's site](https://www.happ.su/).
 - **Windows** — the installer from the developer's page.
 
 ## 2. Copy your subscription link

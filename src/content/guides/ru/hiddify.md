@@ -1,15 +1,15 @@
 ---
 title: Hiddify
 description: Как подключить Foehn в приложении Hiddify на iOS, macOS, Android, Windows и Linux.
-order: 1
+order: 5
 ---
 
-Hiddify — бесплатное приложение с открытым кодом. Оно есть на всех платформах, поэтому мы советуем начинать с него.
+Hiddify — бесплатное приложение с открытым кодом. Оно есть на всех платформах, но на iOS доступно не во всех регионах.
 
 ## 1. Установите приложение
 
-- **iOS и macOS** — App Store.
-- **Android** — Google Play или APK со [страницы релизов](https://github.com/hiddify/hiddify-app/releases).
+- **iOS и macOS** — App Store (на iOS доступно не во всех регионах).
+- **Android** — с [сайта разработчика](https://hiddify.com/).
 - **Windows и Linux** — установщик со [страницы релизов](https://github.com/hiddify/hiddify-app/releases).
 
 ## 2. Скопируйте ссылку подписки

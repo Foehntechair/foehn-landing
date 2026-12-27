@@ -73,7 +73,7 @@ const t = ui[lang];
             {apps.map((app) => (
               <tr>
                 <td>
-                  <a href={app.url} rel="noopener">{app.name}</a>
+                  <a href={app.url} rel="noopener">{app.name}</a>{app.iosLimited && "*"}
                   {app.guide && (
                     <>
                       {" · "}
@@ -86,6 +86,7 @@ const t = ui[lang];
             ))}
           </tbody>
         </table>
+        <p class="note">* {t.iosLimitedNote}</p>
         <p class="note">{t.appsNote}</p>
       </div>
     </div>
