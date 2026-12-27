@@ -52,7 +52,7 @@ export const ui = {
       },
       {
         title: "Установите приложение",
-        text: "Подойдёт любое из списка ниже. Если не знаете, что выбрать, берите Hiddify: оно есть на всех платформах.",
+        text: "Подойдёт любое из списка ниже. Если не знаете, что выбрать, берите Karing: оно есть на всех платформах.",
       },
       {
         title: "Добавьте подписку",
@@ -63,6 +63,7 @@ export const ui = {
     appsHead: ["Приложение", "iOS / macOS", "Android", "Windows / Linux"],
     appsNote: "Ссылки ведут на официальные страницы приложений. Мы не распространяем приложения сами.",
     guideLink: "Инструкция",
+    iosLimitedNote: "На iOS доступно не во всех регионах.",
     principlesTitle: "Принципы",
     principles: [
       { title: "Нет журналов.", text: "Серверы не записывают, какие сайты вы открываете и когда подключаетесь." },
@@ -129,7 +130,7 @@ export const ui = {
       },
       {
         title: "Install an app",
-        text: "Any app from the list below will do. If unsure, pick Hiddify: it's available on every platform.",
+        text: "Any app from the list below will do. If unsure, pick Karing: it's available on every platform.",
       },
       {
         title: "Add the subscription",
@@ -140,6 +141,7 @@ export const ui = {
     appsHead: ["App", "iOS / macOS", "Android", "Windows / Linux"],
     appsNote: "Links lead to the apps' official pages. We don't distribute the apps ourselves.",
     guideLink: "Guide",
+    iosLimitedNote: "On iOS, not available in every region.",
     principlesTitle: "Principles",
     principles: [
       { title: "No logs.", text: "Our servers don't record which sites you open or when you connect." },
@@ -169,9 +171,13 @@ export const ui = {
   },
 } as const;
 
+// `iosLimited`: missing from the App Store in some regions.
 export const apps = [
-  { name: "Hiddify", url: "https://github.com/hiddify/hiddify-app/releases", guide: "hiddify", platforms: [true, true, true] },
-  { name: "sing-box", url: "https://sing-box.sagernet.org/clients/", guide: "singbox", platforms: [true, true, false] },
-  { name: "Happ", url: "https://github.com/Happ-proxy", guide: "happ", platforms: [true, true, true] },
-  { name: "Streisand", url: "https://apps.apple.com/app/streisand/id6450534064", guide: "streisand", platforms: [true, false, false] },
+  { name: "Karing", url: "https://karing.app/download", guide: "karing", platforms: [true, true, true], iosLimited: false },
+  { name: "Clash Mi", url: "https://clashmi.app/download", guide: "clashmi", platforms: [true, true, true], iosLimited: false },
+  { name: "sing-box", url: "https://sing-box.sagernet.org/clients/", guide: "singbox", platforms: [true, true, false], iosLimited: false },
+  { name: "Shadowrocket", url: "https://apps.apple.com/app/id932747118", guide: "shadowrocket", platforms: [true, false, false], iosLimited: false },
+  { name: "Hiddify", url: "https://hiddify.com/", guide: "hiddify", platforms: [true, true, true], iosLimited: true },
+  { name: "Happ", url: "https://www.happ.su/", guide: "happ", platforms: [true, true, true], iosLimited: true },
+  { name: "Streisand", url: "https://apps.apple.com/app/streisand/id6450534064", guide: "streisand", platforms: [true, false, false], iosLimited: true },
 ] as const;

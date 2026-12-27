@@ -1,15 +1,15 @@
 ---
 title: sing-box
 description: Как подключить Foehn в sing-box на iOS, Android и macOS.
-order: 2
+order: 3
 ---
 
 sing-box — бесплатное приложение с открытым кодом. Ссылки на скачивание для каждой платформы собраны на [официальной странице](https://sing-box.sagernet.org/clients/).
 
 ## 1. Установите приложение
 
-- **iOS и macOS** — App Store.
-- **Android** — Google Play или APK со страницы релизов проекта.
+- **iPhone и iPad** — App Store, приложение называется **sing-box MT**.
+- **macOS и Android** — с [сайта разработчика](https://sing-box.sagernet.org/clients/).
 
 ## 2. Скопируйте ссылку подписки
 

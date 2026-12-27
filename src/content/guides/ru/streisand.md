@@ -1,10 +1,10 @@
 ---
 title: Streisand
 description: Как подключить Foehn в приложении Streisand на iPhone, iPad и Mac.
-order: 4
+order: 7
 ---
 
-Streisand — приложение для iPhone, iPad и Mac. Установите его из [App Store](https://apps.apple.com/app/streisand/id6450534064).
+Streisand — приложение для iPhone, iPad и Mac. Установите его из [App Store](https://apps.apple.com/app/streisand/id6450534064). На iOS доступно не во всех регионах.
 
 ## 1. Скопируйте ссылку подписки
 

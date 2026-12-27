@@ -1,10 +1,10 @@
 ---
 title: Streisand
 description: How to connect to Foehn with the Streisand app on iPhone, iPad and Mac.
-order: 4
+order: 7
 ---
 
-Streisand is an app for iPhone, iPad and Mac. Install it from the [App Store](https://apps.apple.com/app/streisand/id6450534064).
+Streisand is an app for iPhone, iPad and Mac. Install it from the [App Store](https://apps.apple.com/app/streisand/id6450534064). On iOS, not available in every region.
 
 ## 1. Copy your subscription link
 
