@@ -56,7 +56,7 @@ export const ui = {
       },
       {
         title: "Добавьте подписку",
-        text: "Вставьте ссылку или отсканируйте QR-код в приложении, выберите профиль «Авто» и подключитесь. Обновления приходят сами.",
+        text: "Вставьте ссылку или отсканируйте QR-код в приложении, выберите сервер и подключитесь. Обновления приходят сами.",
       },
     ],
     appsTitle: "Приложения",
@@ -86,7 +86,7 @@ export const ui = {
       },
       {
         q: "Что делать, если не работает?",
-        a: "Обновите подписку в приложении и попробуйте профиль «Авто». Чаще всего этого достаточно: мы сами переводим подписки на рабочие серверы.",
+        a: "Обновите приложение и подписку в нём, затем подключитесь заново. Чаще всего этого достаточно. Разбор ошибок есть в «Инструкциях», на странице «Если не работает».",
         contact: "Не помогло — напишите нам:",
       },
       {
@@ -137,7 +137,7 @@ export const ui = {
       },
       {
         title: "Add the subscription",
-        text: "Paste the link or scan the QR code in the app, choose the “Auto” profile and connect. Updates arrive automatically.",
+        text: "Paste the link or scan the QR code in the app, choose a server and connect. Updates arrive automatically.",
       },
     ],
     appsTitle: "Apps",
@@ -161,7 +161,7 @@ export const ui = {
       { q: "Do I need to sign up?", a: "No. All you need is your personal subscription link. Don't share it with others." },
       {
         q: "What if it doesn't work?",
-        a: "Update the subscription in your app and try the “Auto” profile. That's usually enough: we move subscriptions to working servers ourselves.",
+        a: "Update the app and the subscription in it, then connect again. That's usually enough. Errors are explained under “Guides”, on the “Troubleshooting” page.",
         contact: "Still stuck? Write to us:",
       },
       {
