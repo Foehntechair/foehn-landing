@@ -1,31 +1,51 @@
 ---
 title: Hiddify
-description: How to connect to Foehn with the Hiddify app on iOS, macOS, Android, Windows and Linux.
+description: "How to set up Foehn in Hiddify on iOS, macOS, Android, Windows and Linux."
 order: 5
 ---
 
-Hiddify is a free, open-source app available on every platform, though on iOS not in every region.
+Hiddify is a free, open-source app for every platform. Recent versions turn on the encryption we need by themselves.
 
 ## 1. Install the app
 
-- **iOS and macOS** — App Store (on iOS, not available in every region).
-- **Android** — from the [developer's site](https://hiddify.com/).
-- **Windows and Linux** — the installer from the [releases page](https://github.com/hiddify/hiddify-app/releases).
+- **iPhone and iPad** — App Store, not available in every region.
+- **Android, macOS, Windows and Linux** — from the [developer's site](https://hiddify.com/) or the [releases page](https://github.com/hiddify/hiddify-app/releases).
+
+You need version **5.9 or newer**. The old 4.1.1 won't connect.
 
 ## 2. Copy your subscription link
 
-This is the personal link you received with your invite. Don't share it with others.
+This is the personal link from your invite; it starts with `https://`. Copy all of it. Don't share it, and don't post screenshots of it or its QR code: anyone who has it can connect as you.
 
 ## 3. Add the subscription
 
-Open Hiddify, tap **“+”** (new profile) and choose **“Add from clipboard”**. If you have a QR code, choose scanning instead.
+1. On the home screen, tap **“+”**.
+2. Choose **“Clipboard”**. Or choose **“Manually”**, paste the link into the **URL** field and tap **“Add”**. For a QR code, use **“QR code”**.
 
-## 4. Connect
+## 4. Choose a server and connect
 
-Pick the **“Auto”** profile and tap the big connect button. On first launch the system will ask you to allow adding a configuration — allow it.
+Tap the big connect button. You choose the server under **“Proxies”**. On a computer, choose the **VPN** mode so that every program goes through Foehn, not just the browser.
 
-## If something doesn't work
+On first launch the system asks for permission to add a VPN configuration. Allow it, otherwise the app can't connect.
 
-The subscription updates by itself, but you can refresh it manually with the update button next to the profile. That's usually enough.
+## 5. Check that it works
+
+Open a site that shows your IP address, for example [ifconfig.co](https://ifconfig.co). The country should match the server you chose. If the site doesn't open or the country hasn't changed, see below.
+
+## If it doesn't work
+
+### The link can't be added
+
+Copy it again, all of it. It should start with `https://`.
+
+### Connected, but sites don't open
+
+Update the app, then the subscription (**“Update profile”**). If you've set the Reality key to **classical**, go back to the default: our servers reject classical connections.
+
+### On a computer, only the browser uses the VPN
+
+The app is in **“System proxy”** mode. Switch **“Service mode”** to **VPN**: “Settings” → “Inbound”.
+
+Other errors, and what to send to support: [Troubleshooting](../troubleshooting/).
 
 Button names may differ slightly between app versions.
