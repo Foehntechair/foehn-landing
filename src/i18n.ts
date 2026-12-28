@@ -22,12 +22,12 @@ export const ui = {
   ru: {
     title: "Foehn — приватный доступ в открытый интернет",
     description:
-      "Foehn — частный и быстрый доступ к открытому интернету. Без логов, без лишних данных, без сложных настроек.",
+      "Foehn — частный и быстрый доступ к открытому интернету. Без журналов посещений, без лишних данных, без сложных настроек.",
     slogan: "Воздух находит путь",
     homeLabel: "Foehn — на главную",
     nav: { how: "Как подключиться", principles: "Принципы", faq: "Вопросы", guides: "Инструкции" },
     eyebrow: "Сейчас по приглашениям",
-    lead: "Частный и быстрый доступ к открытому интернету. Без логов, без лишних данных, без сложных настроек.",
+    lead: "Частный и быстрый доступ к открытому интернету. Без журналов посещений, без лишних данных, без сложных настроек.",
     ctaPrimary: "Как подключиться",
     ctaSecondary: "Что мы не храним",
     features: [
@@ -41,7 +41,7 @@ export const ui = {
       },
       {
         title: "Приватно",
-        text: "Мы не ведём журналы посещений и не храним, куда и когда вы подключались. Для доступа не нужны ни имя, ни телефон.",
+        text: "Мы не записываем, какие сайты вы открываете. Видим объём трафика по локациям и время последнего подключения. Ни имя, ни телефон не нужны.",
       },
     ],
     howTitle: "Как подключиться",
@@ -52,7 +52,7 @@ export const ui = {
       },
       {
         title: "Установите приложение",
-        text: "Подойдёт любое из списка ниже. Если не знаете, что выбрать, берите Karing: оно есть на всех платформах.",
+        text: "Поставьте сразу два из списка ниже, основное и запасное: если одно пропадёт из магазина или перестанет работать, второе уже будет под рукой. Не знаете, что выбрать, берите Karing и Clash Mi: они есть на всех платформах.",
       },
       {
         title: "Добавьте подписку",
@@ -66,7 +66,10 @@ export const ui = {
     iosLimitedNote: "На iOS доступно не во всех регионах.",
     principlesTitle: "Принципы",
     principles: [
-      { title: "Нет журналов.", text: "Серверы не записывают, какие сайты вы открываете и когда подключаетесь." },
+      {
+        title: "Нет журналов посещений.",
+        text: "Серверы не записывают, какие сайты вы открываете. Для работы подписки сохраняются объём трафика и время последнего подключения.",
+      },
       { title: "Минимум данных.", text: "Для доступа достаточно ссылки подписки. Мы не спрашиваем имя, телефон или почту." },
       {
         title: "Серверы без памяти.",
@@ -100,12 +103,12 @@ export const ui = {
   en: {
     title: "Foehn — private access to the open internet",
     description:
-      "Foehn is private, fast access to the open internet. No logs, no unnecessary data, no complicated setup.",
+      "Foehn is private, fast access to the open internet. No browsing logs, no unnecessary data, no complicated setup.",
     slogan: "Air finds a way",
     homeLabel: "Foehn — home",
     nav: { how: "Get connected", principles: "Principles", faq: "FAQ", guides: "Guides" },
     eyebrow: "Invite only for now",
-    lead: "Private, fast access to the open internet. No logs, no unnecessary data, no complicated setup.",
+    lead: "Private, fast access to the open internet. No browsing logs, no unnecessary data, no complicated setup.",
     ctaPrimary: "Get connected",
     ctaSecondary: "What we don't keep",
     features: [
@@ -119,7 +122,7 @@ export const ui = {
       },
       {
         title: "Private",
-        text: "We keep no browsing logs and don't store where or when you connected. No name or phone number required.",
+        text: "We don't record which sites you open. We do see traffic volume per location and when you last connected. No name or phone number required.",
       },
     ],
     howTitle: "Get connected",
@@ -130,7 +133,7 @@ export const ui = {
       },
       {
         title: "Install an app",
-        text: "Any app from the list below will do. If unsure, pick Karing: it's available on every platform.",
+        text: "Install two from the list below, a main one and a spare: if one disappears from the store or stops working, the other is already there. If unsure, pick Karing and Clash Mi: both are available on every platform.",
       },
       {
         title: "Add the subscription",
@@ -144,7 +147,10 @@ export const ui = {
     iosLimitedNote: "On iOS, not available in every region.",
     principlesTitle: "Principles",
     principles: [
-      { title: "No logs.", text: "Our servers don't record which sites you open or when you connect." },
+      {
+        title: "No browsing logs.",
+        text: "Our servers don't record which sites you open. To run your subscription we keep traffic volume and the time of your last connection.",
+      },
       { title: "Minimal data.", text: "A subscription link is all you need. We don't ask for your name, phone or email." },
       { title: "Amnesic servers.", text: "Working data on our servers lives only in RAM and disappears on restart." },
       { title: "Open technology.", text: "We use open, community-reviewed protocols and apps." },
